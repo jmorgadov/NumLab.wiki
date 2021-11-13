@@ -1,3 +1,5 @@
+*Las siguientes ideas pueden estar sujetas a cambios*
+
 # Ejecución
 
 Para ejecutar un script se podrá realizar de la siguiente forma:
