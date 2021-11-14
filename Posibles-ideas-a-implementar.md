@@ -124,3 +124,7 @@ sim foo(integer_gen, 'bar')
 ```
 
 Dentro del scope de un `gen` se podrán usar palabras claves como `unif` (que pude representar un número random entre 0 y 1 bajo una distribución uniforme), `norm` (que respresenta un numero random bajo una distribución normal con media 0), etc.
+
+## Matrices
+
+Se adicionará un tipo nuevo `matrix` build-in. Muchos de los problemas numéricos requieren un trabajo con matrices, por lo que tener una estructura build-in que las represente será de gran ayuda para la solución de los mismos.
