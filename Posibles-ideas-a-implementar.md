@@ -2,16 +2,94 @@
 
 # Ejecución
 
+## Ejecución por consola
+
 Para ejecutar un script se podrá realizar de la siguiente forma:
 
 ```bash
 >>> numlab my_script.nlb
 ```
 
-El lenguaje ofrecerá una serie de comandos para la ejecución. Por ejemplo, se podría limitar la cantidad de variables en la ejecución de un archivo de la siguiente forma:
+El lenguaje ofrecerá una serie de comandos para la ejecución. Por ejemplo, se podría limitar la ejecución de un archivo con respecto a varios párametros:
+
+- Cantidad de variables
+
+    ```bash
+    >>> numlab my_script.nlb --var-limit 8
+    ```
+
+    Dada la configuaración anterior y el siguiente código:
+
+    ```python
+    x = 42
+    y = 37
+    z = x+y
+    print(z)
+    w = 3*z+y
+    ```
+
+    La ejecución se hará correctamente hasta la cuarta línea, después se deberá lanzar un error al tratar de crear una nueva variable.
+
+- Cantidad de memoria que puede utilizar con su respectiva unidad
+
+    ```bash
+    >>> numlab my_script.nlb --mem-limit 256 kb
+    ...
+    >>> numlab my_script.nlb --mem-limit 2 mb
+    ```
+
+- Cantidad de operaciones por unidad de tiempo
+
+    ``` bash
+    >>> numlab my_script.nlb --ops 3
+    ```
+
+    Dada la configuaración anterior y el siguiente código:
+
+    ``` python
+    prime_list = [2,3,5,7,11,13,17]
+    for i in prime_list:
+        print(i)
+    ```
+
+    En la primera *"unidad de tiempo"* deberá imprimir:
+
+    ``` bash
+    >>> 2
+    >>> 3
+    >>> 5
+    ```
+
+    En la segunda:
+
+    ``` bash
+    >>> 7
+    >>> 11
+    >>> 13
+    ```
+
+    Y por último:
+
+    ``` bash
+    >>> 15
+    ```
+
+## Ejecución con archivos secundarios
+
+Para la ejecución de un script podríamos tener un archivo `config.JSON` en el cual se encuentren los parámetros a definidos para la ejecución. Por ejemplo, dado el siguiente archivo:
+
+```JSON
+{
+    "var_limit": 8,
+    "mem_limit": 8,
+    "ops": 8
+}
+```
+
+Correr el script sería de la siguiente forma:
 
 ```bash
->>> numlab my_script.nlb --var-limit 8
+>>> numlab my_script.nlb --config config.json
 ```
 
 # Código
