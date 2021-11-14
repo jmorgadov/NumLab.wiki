@@ -12,67 +12,67 @@ Para ejecutar un script se podrá realizar de la siguiente forma:
 
 El lenguaje ofrecerá una serie de comandos para la ejecución. Por ejemplo, se podría limitar la ejecución de un archivo con respecto a varios párametros:
 
-- Cantidad de variables
+### Cantidad de variables
 
-    ```bash
-    >>> numlab my_script.nlb --var-limit 8
-    ```
+```bash
+>>> numlab my_script.nlb --var-limit 8
+```
 
-    Dada la configuaración anterior y el siguiente código:
+Dada la configuaración anterior y el siguiente código:
 
-    ```python
-    x = 42
-    y = 37
-    z = x+y
-    print(z)
-    w = 3*z+y
-    ```
+```python
+x = 42
+y = 37
+z = x+y
+print(z)
+w = 3*z+y
+```
 
-    La ejecución se hará correctamente hasta la cuarta línea, después se deberá lanzar un error al tratar de crear una nueva variable.
+La ejecución se hará correctamente hasta la cuarta línea, después se deberá lanzar un error al tratar de crear una nueva variable.
 
-- Cantidad de memoria que puede utilizar con su respectiva unidad
+### Cantidad de memoria que puede utilizar con su respectiva unidad
 
-    ```bash
-    >>> numlab my_script.nlb --mem-limit 256 kb
-    ...
-    >>> numlab my_script.nlb --mem-limit 2 mb
-    ```
+```bash
+>>> numlab my_script.nlb --mem-limit 256 --mem-unit kb
+...
+>>> numlab my_script.nlb --mem-limit 2 --mem-unit mb
+```
 
-- Cantidad de operaciones por unidad de tiempo
+### Cantidad de operaciones por unidad de tiempo
 
-    ``` bash
-    >>> numlab my_script.nlb --ops 3
-    ```
+``` bash
+>>> numlab my_script.nlb --ops 3
+```
 
-    Dada la configuaración anterior y el siguiente código:
+Dada la configuaración anterior y el siguiente código:
 
-    ``` python
-    prime_list = [2,3,5,7,11,13,17]
-    for i in prime_list:
-        print(i)
-    ```
+``` python
+prime_list = [2,3,5,7,11,13,17]
+for i in prime_list:
+    print(i)
+```
 
-    En la primera *"unidad de tiempo"* deberá imprimir:
+En la primera *"unidad de tiempo"* deberá imprimir:
 
-    ``` bash
-    >>> 2
-    >>> 3
-    >>> 5
-    ```
+``` bash
+>>> 2
+>>> 3
+>>> 5
+```
 
-    En la segunda:
+En la segunda:
 
-    ``` bash
-    >>> 7
-    >>> 11
-    >>> 13
-    ```
+``` bash
+>>> 7
+>>> 11
+>>> 13
+```
 
-    Y por último:
+Y por último:
 
-    ``` bash
-    >>> 15
-    ```
+``` bash
+>>> 15
+```
 
 ## Ejecución con archivos secundarios
 
