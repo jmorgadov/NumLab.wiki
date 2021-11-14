@@ -4,7 +4,11 @@ Para cada entrega se escribirá el reporte en esta página. Cada reporte contend
 
 1. [Primera entrega](https://github.com/jmorgadov/NumLab/wiki/_new#primera-entrega)
 
+***
+
 # Primera entrega
+
+- Milestone: [https://github.com/jmorgadov/NumLab/milestone/1](https://github.com/jmorgadov/NumLab/milestone/1)
 
 ## Implementaciones
 
@@ -77,8 +81,8 @@ Esta estructura no se ha implementado completamente. Por ahora solo puede calcul
 
 ## Próximos pasos
 
-Entre os próximos objetivos a lograr se encuentran:
+Entre los próximos objetivos a lograr se encuentran:
 
 - Terminar de implementar las funcionalidades básicas del parser y lograr que puede generar un árbol de derivación.
 - Estructurar las bases de la gramática de **NumLab** (tomando como referencia la [gramática de python v3.7](https://docs.python.org/3.7/reference/grammar.html)).
-- Seguir recopilando nuevas ideas que vayan surgiendo.
+- Seguir recopilando [nuevas ideas](https://github.com/jmorgadov/NumLab/wiki/Posibles-ideas-a-implementar) que vayan surgiendo.
