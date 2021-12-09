@@ -1,5 +1,19 @@
 # NumLab
 
+## Índice
+
+### Información General
+
+ - [Resumen del Proyecto](https://github.com/jmorgadov/NumLab/wiki#breve-resumen)
+ - [Miembros del equipo](https://github.com/jmorgadov/NumLab/wiki#miembros-del-equipo)
+ - [Ideas a implementar](https://github.com/jmorgadov/NumLab/wiki/Posibles-ideas-a-implementar)
+ - [Reportes](https://github.com/jmorgadov/NumLab/wiki/Reportes)
+
+### Implementación
+
+ - [Expresiones regulares](https://github.com/jmorgadov/NumLab/wiki/Expresiones-Regulares)
+
+
 ## Breve resumen
 
 El objetivo principal de este proyecto es diseñar un lenguaje que permita
