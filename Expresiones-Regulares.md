@@ -1,6 +1,6 @@
 # Expresiones regulares
 
-Para el matcheo de expresiones regulares se construye un autómata siguiendo el algoritmo constructivo de [Thompsom](https://en.wikipedia.org/wiki/Thompson%27s_construction). Por comididad a la hora de implementar y cosntruir el autómata se establecen dos lenguajes de expresiones regulares: el [Básico](https://github.com/jmorgadov/NumLab/wiki/_new#lenguaje-de-expresiones-regulares-b%C3%A1sico) y el [Avanzado](https://github.com/jmorgadov/NumLab/wiki/_new#lenguaje-de-expresiones-regulares-avanzado).
+Para el matcheo de expresiones regulares se construye un autómata siguiendo el algoritmo constructivo de [Thompsom](https://en.wikipedia.org/wiki/Thompson%27s_construction). Por comididad a la hora de implementar y cosntruir el autómata se establecen dos lenguajes de expresiones regulares: el [Básico](https://github.com/jmorgadov/NumLab/wiki/Expresiones-Regulares#lenguaje-de-expresiones-regulares-b%C3%A1sico) y el [Avanzado](https://github.com/jmorgadov/NumLab/wiki/_new#lenguaje-de-expresiones-regulares-avanzado).
 
 El lenguaje básico contiene todo lo necesario para construir cualquier expresión regular. El lenguaje avanzado es una extensión del básico donde ciertos comandos se podrán expresar de una forma más cómoda.
 
