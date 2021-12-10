@@ -34,20 +34,6 @@ A continuación se muestran los operadores y caracteres especiales que componen 
 
      **Puede matchear las cadenas:** `"a", "ab", "abb", ...` (NO `"abab"`)
 
-### Operador `+`
-
- - `a+`
-
-    **Significa:** `a` una o más veces
-
-    **Puede matchear las cadenas:** `"a", "aa", ...` (NO `""`)
-
- - `ab+`
-
-    **Significa:** `a` una sola vez y luego `b` una o más veces
-
-    **Puede matchear las cadenas:** `"ab", "ab", "abb", ...` (NO `"a"`)
-
 ### Operador `|`
 
  - `a|b`
@@ -127,6 +113,21 @@ A continuación se muestran los operadores y caracteres especiales que componen 
 > ⚠️ Implementación en curso ... ⚙️🔧 
 
 A continuación se exponen las nuevas funcionalidades que se pueden utilizar:
+
+
+### Operador `+`
+
+ - `a+` equivale a `a|a*`
+
+    **Significa:** `a` una o más veces
+
+    **Puede matchear las cadenas:** `"a", "aa", ...` (NO `""`)
+
+ - `ab+` equivale a `a(b|b*)`
+
+    **Significa:** `a` una sola vez y luego `b` una o más veces
+
+    **Puede matchear las cadenas:** `"ab", "ab", "abb", ...` (NO `"a"`)
 
 ### Operador `[]`
 
