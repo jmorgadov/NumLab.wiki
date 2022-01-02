@@ -182,10 +182,10 @@ La estructura `LRTable` se encarga de computar la tabla `LR1` de  una gramática
 Cada posición de la tabla puede ser de 3 tipos diferentes: `str`, `int` o `Production`.
 
 - **Si el tipo es `str`**: Esto representa la acción `ACCEPT` o `OK` que indica que se terminó de parsear correctamente.
-- **Si el tipo es `int`**: El valor en la opsición indica el próximo estado al que semoverá el autómata (estos representan los `ACTION`s donde hay que hacer *shift* o los `GOTO`s luego de un `reduce`.
+- **Si el tipo es `int`**: El valor en la posición indica el próximo estado al que semoverá el autómata (estos representan los `ACTION`s donde hay que hacer *shift* o los `GOTO`s luego de un *reduce*.
 - **Si el tipo es `Production`**: Indica que la acción a realizar es *reduce* usando la producción que se encuentra en esa psoción de la tabla.
 
-Luego de crear un parser (dado una gramática y un tokenizer) se usa la función alguna de las funciones `parse`, `parse_tokens`, `parse_file` en dependencia de lo necesitado. Estas funciones devuelve el `AST` resultante.
+Luego de crear un parser (dado una gramática y un tokenizador) se usa alguna de las funciones `parse`, `parse_tokens` o `parse_file` en dependencia de lo necesitado. Estas funciones devuelven el `AST` resultante.
 
 > Ejemplo:
 > ```python
