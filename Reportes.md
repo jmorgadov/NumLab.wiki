@@ -3,6 +3,7 @@ Para cada entrega se escribirá el reporte en esta página. Cada reporte contend
 # Índice
 
 1. [Primer reporte](https://github.com/jmorgadov/NumLab/wiki/Reportes#primer-reporte)
+2. [Segundo reporte](https://github.com/jmorgadov/NumLab/wiki/Reportes#segundo-reporte)
 
 ***
 
