@@ -97,9 +97,3 @@ A continuación se muestran los operadores y caracteres especiales que componen 
  - `\n`
 
     **Significa:** salto de línea
-
-### Ejemplos:
-
- - Nombre: `\A\a+`
- - Nombre y apellido: `\A\a+\s\A\a+` (o equivalente: `\A\a+ \A\a+`)
- - Correo electrónico: `(\a|\d|\.)+@(\a|\d)+\.(\a|\d)+`
